@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["crates/wallet-core", "crates/wallet-cli"]
+members = ["crates/wallet-core", "crates/wallet-cli", "crates/wallet-ffi"]
 
 [workspace.package]
 version = "0.1.0"

@@ -1,3 +1,5 @@
 /target
 *.wallet
 .env
+/ios/Frameworks
+xcuserdata/
