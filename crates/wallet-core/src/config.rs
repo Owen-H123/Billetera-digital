@@ -33,7 +33,7 @@ impl Config {
         Self {
             bitcoin: BitcoinConfig {
                 network: Network::Signet,
-                esplora_url: "https://mutinynet.com/api".to_string(),
+                esplora_url: "https://mempool.space/signet/api".to_string(),
             },
             evm: EvmConfig {
                 rpc_url: "https://sepolia.base.org".to_string(),
